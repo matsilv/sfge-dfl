@@ -11,8 +11,8 @@ from . import dataset_split
 # Relative tolerance used to compare the metrics of a training run with the reference ones in sanity-check/. Training
 # results are not bit-for-bit reproducible across machines (for example, the solver may return a different optimal
 # solution), so the pandas default (rtol=1e-5) fails on hardware other than the one the references were created on.
-# Differences observed between machines are around 1e-4.
-RESULTS_RTOL = 1e-3
+# Differences observed between machines are up to about 2.4e-3.
+RESULTS_RTOL = 5e-3
 
 ########################################################################################################################
 
